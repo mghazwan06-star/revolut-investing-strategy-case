@@ -1,6 +1,6 @@
 # Prototype test: does the proposed view help?
 
-[← Deck](../06-deck/README.md) · **Step 7 of 8: Prototype test** · Next: [Business case →](../08-business-case/business-case.md) · [Overview](../README.md)
+[← Deck](../06-deck/README.md) · **Step 7 of 8: Prototype test** · Next: [Business case →](../08-business-case/README.md) · [Overview](../README.md)
 
 After the PRD, I tested the proposal with 30 new people in two rounds: 10, then 20 a week later. This page records what I did and what I found. **Evidence label: Primary** (my own sessions, run in November 2026).
 

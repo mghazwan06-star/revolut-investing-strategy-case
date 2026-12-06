@@ -10,7 +10,7 @@ Before designing any slide I agreed the storyline as a ghost deck: the argument 
 
 | # | Action title | Exhibit |
 | --- | --- | --- |
-| 1 | Revolut loses first-time investors at fund choice, not at fees. Fixing it pays back at about 36,000 stalled users a year. | Executive summary: question, answer, test results, value |
+| 1 | Revolut loses first-time investors at fund choice, not at fees. Fixing it could pay back at about 36,000 stalled users a year. | Executive summary: question, answer, test results, value |
 | 2 | Revolut is pushing passive investing: its EEA brokerage nearly doubled fee income in 2025. | Fee income and client securities, 2023 to 2025 (audited reports) |
 | 3 | Students lose the most confidence at one step: choosing between near-identical funds. | Journey map |
 | 4 | Search "S&P 500" and three funds appear, with nothing that says how they differ. | Annotated screenshot |

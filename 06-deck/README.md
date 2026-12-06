@@ -5,11 +5,11 @@
 Read it here, or [download the PDF](revolut-teardown-deck.pdf). Each title is the slide's conclusion, so the titles alone tell the story. Slides 1 to 10 make the strategy case. Appendix slides A1 to A5 hold the product and research detail behind it. The plan behind the storyline is in [storyline.md](storyline.md).
 
 ### 1. Overview
-![Overview. Revolut loses first-time investors at fund choice, not at fees. Fixing it pays back at about 36,000 stalled users a year. The question: what is it worth to Revolut to help a first-time investor choose with confidence, without giving advice? My answer in three parts: close the leak with a neutral side-by-side view of funds on the same index; value it as activation, not fees; prove it with a controlled experiment before a full build. Test results, today versus new view: chose a fund and could say why 40% to 60%; understood the risk 30% to 60%; read the screen as advice 30% to 10%. What it is worth: Base case pays back at about 36,000 stalled users a year, 0.05% of Revolut's 68.3m customers.](slides/slide-01-overview.png)
+![Overview. Revolut loses first-time investors at fund choice, not at fees. Fixing it could pay back at about 36,000 stalled users a year. The question: what is it worth to Revolut to help a first-time investor choose with confidence, without giving advice? My answer in three parts: close the leak with a neutral side-by-side view of funds on the same index; value it as activation, not fees; prove it with a controlled experiment before a full build. Test results, today versus new view: chose a fund and could say why 40% to 60%; understood the risk 30% to 60%; read the screen as advice 30% to 10%. What it is worth: Base-case estimate, pays back at about 36,000 stalled users a year, 0.05% of Revolut's 68.3m customers worldwide.](slides/slide-01-overview.png)
 
 ### 2. Why it matters now
 ![Revolut is pushing passive investing: its EEA brokerage nearly doubled fee income in 2025. Fee and commission income of Revolut Securities Europe UAB: €6.0m in 2023, €41.8m in 2024, €81.1m in 2025, 1.9 times in 2025. Client securities held: €2.96bn, €9.10bn, €13.60bn, up 49% in 2025. Other signals: free ETF investment plans on every plan since December 2024; group Wealth revenue $876m, up 31%; 68.3m retail customers, up 30%, over 63% of new customers through word of mouth or referral. The traffic is there; the bottleneck is the moment a first-timer has to pick one fund.](slides/slide-02-why-now.png)
-Details: [business case](../08-business-case/business-case.md#1-why-this-matters-to-revolut-now)
+Details: [business case](../08-business-case/README.md#1-why-this-matters-to-revolut-now)
 
 ### 3. Where the funnel leaks
 ![Students lose the most confidence at one step: choosing between near-identical funds. Confidence from 1 to 5 at each step: arrive 4, sign up 3, choose a fund 1.5 to 2, place the order 4, afterwards 3. Both students who had never invested left at the choose-a-fund step.](slides/slide-03-journey.png)
@@ -29,15 +29,15 @@ Details: [prototype test](../07-prototype-test/README.md)
 
 ### 7. What it is worth
 ![Fees alone barely pay for the fix. The value is turning existing customers into investors. One yearly cohort over 3 years, Low, Base, High: stalled users a year 50,000, 200,000, 500,000; extra first-order rate 2%, 5%, 10%; extra first-time investors 1,000, 10,000, 50,000; value per extra investor €44, €98, €235; cost €350k, €175k, €80k; net value minus €306k, €0.80m, €11.7m; stalled users a year to break even about 398,000, 36,000, 3,400. Most of the value per investor is acquisition cost avoided, a share of the €160 a peer broker pays; brokerage fees are a small part. Base break-even on fees alone: about 195,000 stalled users a year; with activation counted: about 36,000.](slides/slide-07-value.png)
-Details: [sizing model](../08-business-case/README.md)
+Details: [sizing model](../08-business-case/sizing-model.md)
 
 ### 8. What decides it
 ![The case turns on one number: how much of the test gain becomes real first orders. A heatmap of Base-case net value over 3 years by stalled users a year (25,000 to 500,000) and pass-through (5% to 50%); losses at small pools and low pass-through, €805k at the Base case of 200,000 users and 25%. Stalled users a year needed to break even: about 179,000 at 5% pass-through, 89,000 at 10%, 36,000 at 25%, 18,000 at 50%.](slides/slide-08-sensitivity.png)
-Details: [sizing model](../08-business-case/README.md) · [spreadsheet](../08-business-case/revolut-sizing-model.xlsx)
+Details: [sizing model](../08-business-case/sizing-model.md) · [spreadsheet](../08-business-case/revolut-sizing-model.xlsx)
 
 ### 9. Recommendation
-![Run a controlled experiment before a full build: more first orders, without more trading. Primary metric: of new EEA users who open a broad index fund, the share who place a first order within 7 days; about 1,100 users per group detect the Base effect, about 6,500 the cautious one. Guardrails that must not rise: trades per month, first buys in single stocks, leveraged products or CFDs, advice-reading complaints and support contacts. Steps: prototype test done; compliance review and fix what blocks the 40%; controlled experiment that measures pass-through; go or stop.](slides/slide-09-next.png)
-Details: [business case](../08-business-case/business-case.md#4-recommendation) · [PRD metrics](../05-prd/prd.md#5-success-metrics-g3-approved-oct-19)
+![Run a controlled experiment before a full build: more first orders, without more trading. Primary metric: of new EEA users who open a broad index fund, the share who place a first order within 7 days; about 1,700 users per group detect the Base effect, about 10,100 the cautious one. Guardrails that must not rise: trades per month, first buys in single stocks, leveraged products or CFDs, advice-reading complaints and support contacts. Steps: prototype test done; compliance review and fix what blocks the 40%; controlled experiment that measures pass-through; go or stop.](slides/slide-09-next.png)
+Details: [business case](../08-business-case/README.md#4-recommendation) · [PRD metrics](../05-prd/prd.md#5-success-metrics-g3-approved-oct-19)
 
 ### 10. What I learned
 ![My first guess was wrong. Writing the rule down first is what caught it. Four lessons: set the bar before the evidence; finding is not choosing; the obvious revenue line was the weak one; test cheaply and report the cost too. Limits: small samples; both versions in one session; I ran and scored the tests; no Revolut data, so pool size, pass-through and build cost are assumptions; advice boundary from secondary sources.](slides/slide-10-lessons.png)
