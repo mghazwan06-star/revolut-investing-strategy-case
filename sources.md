@@ -2,7 +2,7 @@
 
 # Sources
 
-**Primary:** the author's own app walkthrough (Oct 18 to 19, 2026; see the [teardown log](02-teardown/teardown-log.md)) and six student interviews (Oct 19, 2026; notes private, summarised in the [synthesis](03-research/synthesis.md)).
+**Primary:** the author's own app walkthrough (Oct 18 to 19, 2026; see the [teardown log](02-teardown/teardown-log.md)), six student interviews (Oct 19, 2026; notes private, summarised in the [synthesis](03-research/synthesis.md)), and a 30-person prototype test (Nov 2026; see the [prototype test](07-prototype-test/README.md)).
 
 **Secondary:** public sources, with the date checked. In-app figures beat any third-party figure.
 
@@ -22,6 +22,10 @@
 | [Upvest case study: Revolut](https://upvest.co/success-stories/revolut-scales-its-stocks-and-etfs-offering-to-millions-end-users-with-upvest) | How the investing product was built | Oct 18, 2026 |
 | [FCA: trading apps under review](https://www.fca.org.uk/news/press-releases/fca-keeps-trading-apps-under-review-over-gaming-concerns) | Guardrails (UK context) | Oct 18, 2026 |
 | Amazon "Working Backwards" PR/FAQ format; *The Mom Test*; jobs to be done; Teresa Torres on opportunity solution trees and interview snapshots | Method | Oct 18 to 19, 2026 |
+| [Revolut Securities Europe UAB, annual report 2025](https://assets.revolut.com/pdf/RSE_Annual_Financial_Report_2025_EN.pdf) (audited) | Business case: EEA brokerage income, fee split, client securities | Dec 6, 2026 |
+| [Revolut Securities Europe UAB, annual report 2024](https://assets.revolut.com/pdf/RSE_Annual_Financial_Report_2024_EN.pdf) (audited) | Business case: 2024 comparatives; ETF plans launched Dec 2024 | Dec 6, 2026 |
+| Revolut 2025 results (68.3m retail customers; Wealth revenue $876m), as reproduced by [FinTech Australia](https://www.fintechaustralia.org.au/community-news/revolut-reports-record-profit-of-usd23bn-for-2025-as-revenue-surges-to-usd6bn) and [AJ Bell / PA](https://www.ajbell.co.uk/news/articles/revolut-reveals-record-profit-landmark-year-customer-base-jumps) | Business case: group context | Dec 6, 2026 |
+| [XTB preliminary 2025 results](https://ir.xtb.com/en/xtb-ends-2025-with-a-record-of-eur-506-7-mm-operating-income-and-2-16-mm-clients/) | Business case: €160 average cost to acquire a new client | Dec 6, 2026 |
 
 ---
 
