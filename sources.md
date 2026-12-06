@@ -2,7 +2,7 @@
 
 # Sources
 
-**Primary:** the author's own app walkthrough (Oct 18 to 19, 2026; see the [teardown log](02-teardown/teardown-log.md)), six student interviews (Oct 19, 2026; notes private, summarised in the [synthesis](03-research/synthesis.md)), and a 30-person prototype test (Nov 2026; see the [prototype test](07-prototype-test/README.md)).
+**Primary:** the author's own app walkthrough (Oct 18 to 19, 2026; see the [teardown log](appendix/a2-app-review/teardown-log.md)), six student interviews (Oct 19, 2026; notes private, summarised in the [synthesis](appendix/a3-user-research/synthesis.md)), and a 30-person prototype test (Nov 2026; see the [prototype test](03-test-results/README.md)).
 
 **Secondary:** public sources, with the date checked. In-app figures beat any third-party figure.
 
