@@ -1,4 +1,4 @@
-[← PRD](../05-prd/prd.md) · **Step 6 of 7: Deck** · [Prototype test →](../07-prototype-test/README.md) · [Overview](../README.md)
+[← PRD](../05-prd/prd.md) · **Step 6 of 8: Deck** · [Prototype test →](../07-prototype-test/README.md) · [Overview](../README.md)
 
 # The case in twelve slides
 

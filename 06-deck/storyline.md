@@ -1,4 +1,4 @@
-[← Deck](README.md) · **Step 6 of 7: Deck** · Next: [Prototype test →](../07-prototype-test/README.md) · [Overview](../README.md)
+[← Deck](README.md) · **Step 6 of 8: Deck** · Next: [Prototype test →](../07-prototype-test/README.md) · [Overview](../README.md)
 
 # Deck storyline
 
