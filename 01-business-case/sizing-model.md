@@ -22,7 +22,7 @@ The one-page argument is in the [business case](README.md). This page explains t
 
 ## Result in one line
 
-In the Base case, the model estimates the fix pays back once about **36,000 stalled users a year** reach the new view. That is about **0.05% of Revolut's 68.3m retail customers worldwide**. The Low case needs about 400,000 and the High case about 3,400. The answer depends far more on how much of the test lift turns into real purchases than on any other input. That is the thing a controlled experiment has to measure.
+In the Base case, the fix breaks even once about **36,000 stalled users a year** reach it. This is a threshold, not a forecast. For scale only, it is about 0.05% of Revolut's 68.3m retail customers worldwide; the EEA count is not published. The Low case needs about 400,000 and the High case about 3,400. The answer depends far more on how much of the test lift turns into real purchases than on any other input. That is the thing a controlled experiment has to measure.
 
 ## Key outputs (one yearly cohort, 3-year view)
 
@@ -41,8 +41,8 @@ In the Base case, the model estimates the fix pays back once about **36,000 stal
 ## What I learned from building it
 
 1. **Brokerage fees alone barely justify the fix.** Revolut's EEA brokerage earned about 0.8% of average client securities in 2025 (my calculation from its audited report). A student putting €100 a month into a free ETF plan therefore earns Revolut only a few euros a year. On fees alone, the Base case breaks even only at about 195,000 stalled users a year.
-2. **The case rests on activation, not trading.** Revolut already has these first-time investors as customers. A listed European broker (XTB) pays about €160 to win each new investing client. An existing customer who starts investing is worth part of that, and that is where most of the value sits. I count only 25% to 100% of the €160, because XTB's clients trade more actively.
-3. **The weakest input is the pass-through.** The prototype test measured understanding and choice, not purchases. At 5% pass-through, Base needs about 180,000 stalled users a year to pay back. At 25% it pays back from about 36,000. The sensitivity sheet shows the whole grid.
+2. **The case rests on activation, not trading, and activation is valued by a proxy.** Revolut already has these first-time investors as customers. A listed European broker (XTB) pays about €160 to win each new investing client. An existing customer who starts investing is worth part of that, and that is where most of the value sits. I count only 25% to 100% of the €160, because XTB's clients trade more actively. The €160 is a proxy for an investor's worth, not cash Revolut saves. How much of it counts is the **second most important assumption** (third table on the Sensitivity sheet): break-even is about 195,000 stalled users a year at 0% (fees only), 60,000 at 25%, 36,000 at 50% (Base) and 20,000 at 100%.
+3. **The biggest unknown is the pass-through.** The prototype test measured understanding and choice, not purchases. At 5% pass-through, Base needs about 180,000 stalled users a year to pay back. At 25% it pays back from about 36,000. The sensitivity sheet shows the whole grid.
 
 ## How a test would settle it
 

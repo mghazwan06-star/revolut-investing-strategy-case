@@ -4,7 +4,7 @@
 
 **Revolut gets first-time investors as far as the fund list, then loses them at the choice. I found where the funnel leaks, compared five ways to close it, tested the best one with 30 people, and sized what it is worth from audited filings.**
 
-![Overview. Revolut loses first-time investors at fund choice, not at fees. Fixing it could pay back at about 36,000 stalled users a year. The question: what is it worth to Revolut to help a first-time investor choose with confidence, without giving advice? My answer in three parts: close the leak with a neutral same-index comparison, chosen over four alternatives; value it as activation, not fees; prove it with a controlled experiment before a full build. Test results, today versus new view: chose a fund and could say why 40% to 60%; understood the risk 30% to 60%; read the screen as advice 30% to 10%. What it is worth: Base-case estimate, pays back at about 36,000 stalled users a year, 0.05% of Revolut's 68.3m customers worldwide.](02-deck/slides/slide-01-overview.png)
+![Overview. Revolut loses first-time investors at fund choice, not at fees. Fixing it breaks even at about 36,000 stalled users a year. The question: what is it worth to Revolut to help a first-time investor choose with confidence, without giving advice? My answer in three parts: close the leak with a neutral same-index comparison, chosen over four alternatives; value it as activation, not fees; prove it with a controlled experiment before a full build. Test results, today versus new view: chose a fund and could say why 40% to 60%; understood the risk 30% to 60%; read the screen as advice 30% to 10%. What it is worth: Base-case break-even at about 36,000 stalled users a year; a threshold, not a forecast; for scale only, 0.05% of Revolut's 68.3m customers worldwide, EEA count not published.](02-deck/slides/slide-01-overview.png)
 
 ## Results at a glance
 
@@ -15,14 +15,14 @@
 | **Could pick a fund and explain why** | 40% → **60%** | [30-person test](03-test-results/README.md) |
 | **Understood the risk** | 30% → **60%** | [30-person test](03-test-results/README.md) |
 | **Read the screen as advice** (lower is better) | 30% → **10%** | [30-person test](03-test-results/README.md) |
-| **Break-even, Base case** | ~**36,000** stalled users a year (estimate; range ~3,400 to ~398,000) | [Sizing model](01-business-case/sizing-model.md) |
+| **Break-even, Base case** | ~**36,000** stalled users a year: a threshold, not a forecast (range ~3,400 to ~398,000) | [Sizing model](01-business-case/sizing-model.md) |
 | **Recommendation** | A controlled experiment before a full build, with guardrails against over-trading | [Business case](01-business-case/README.md#5-recommendation) |
 
 **The story in four lines**
 - **The business:** Revolut's EEA brokerage nearly doubled fee income in 2025, to €81.1m, and has offered free ETF plans to every customer since December 2024. Passive investing is a growth line.
 - **The leak:** first-time investors who decide to invest find index funds easily, then stall when three near-identical funds appear with nothing explaining the difference. That is the point of highest intent, and both never-invested interviewees left there.
 - **What it is worth:** a passive investor earns Revolut only a few euros a year in fees, so fees alone barely justify a fix. The value is activation: turning customers Revolut already has into investors, worth part of the ~€160 a peer broker pays to win one.
-- **What decides it:** how much of the test gain turns into real first orders. Only a live experiment can measure that, so that is the recommendation.
+- **What decides it:** first, how much of the test gain turns into real first orders, which only a live experiment can measure; second, how much of the €160 benchmark counts as value. Both are shown as ranges.
 
 **Read by role**
 
@@ -62,14 +62,14 @@ I tested the comparison with 30 first-time investors who had never invested onli
 
 ## What it is worth
 
-![Fees alone barely pay for the fix. The value is turning existing customers into investors. One yearly cohort over 3 years, Low, Base, High: stalled users a year 50,000, 200,000, 500,000; extra first-order rate 2%, 5%, 10%; extra first-time investors 1,000, 10,000, 50,000; value per extra investor €44, €98, €235; cost €350k, €175k, €80k; net value minus €306k, €0.80m, €11.7m; stalled users a year to break even about 398,000, 36,000, 3,400. Most of the value per investor is acquisition cost avoided, a share of the €160 a peer broker pays; brokerage fees are a small part. Base break-even on fees alone: about 195,000 stalled users a year; with activation counted: about 36,000.](02-deck/slides/slide-06-value.png)
+![Fees alone barely pay for the fix. The value is turning existing customers into investors. One yearly cohort over 3 years, Low, Base, High: stalled users a year 50,000, 200,000, 500,000; extra first-order rate 2%, 5%, 10%; extra first-time investors 1,000, 10,000, 50,000; value per extra investor €44, €98, €235; cost €350k, €175k, €80k; net value minus €306k, €0.80m, €11.7m; stalled users a year to break even about 398,000, 36,000, 3,400. Most of the value per investor is acquisition cost avoided, a share of the €160 a peer broker pays; brokerage fees are a small part. The €160 is a proxy for an investor's worth, not cash saved, and the share counted is the second most important assumption: break-even about 195,000 stalled users a year at 0% (fees only), 60,000 at 25%, 36,000 at 50% (Base) and 20,000 at 100%.](02-deck/slides/slide-06-value.png)
 
 What drives it:
 1. **Fees are small.** The EEA brokerage earns about 0.8% of average client securities a year (my calculation from its audited 2025 report). On fees alone, the Base case needs about 195,000 stalled users a year.
-2. **Activation is the value.** An existing customer who starts investing is worth part of the roughly €160 a peer broker (XTB) pays to win a new investing client.
-3. **Pass-through is the swing factor.** The test measured choice, not purchases. How much of the 20-point gain becomes real first orders decides the case.
+2. **Activation is the value, valued by a proxy.** An existing customer who starts investing is worth part of the roughly €160 a peer broker (XTB) pays to win a new investing client. Revolut does not pay that for customers it already has, so it is a stand-in for an investor's worth, not cash saved. How much of it counts is the **second most important assumption**: break-even is about 195,000 stalled users a year at 0% (fees only), 60,000 at 25%, 36,000 at 50% (Base) and 20,000 at 100%.
+3. **Pass-through is the biggest unknown.** The test measured choice, not purchases. How much of the 20-point gain becomes real first orders decides the case.
 
-![The case turns on one number: how much of the test gain becomes real first orders. A heatmap of Base-case net value over 3 years by stalled users a year (25,000 to 500,000) and pass-through (5% to 50%); losses at small pools and low pass-through, €805k at the Base case of 200,000 users and 25%. Stalled users a year needed to break even: about 179,000 at 5% pass-through, 89,000 at 10%, 36,000 at 25%, 18,000 at 50%.](02-deck/slides/slide-07-sensitivity.png)
+![The biggest unknown is pass-through: how much of the test gain becomes real first orders. A heatmap of Base-case net value over 3 years by stalled users a year (25,000 to 500,000) and pass-through (5% to 50%); losses at small pools and low pass-through, €805k at the Base case of 200,000 users and 25%. Stalled users a year needed to break even: about 179,000 at 5% pass-through, 89,000 at 10%, 36,000 at 25%, 18,000 at 50%.](02-deck/slides/slide-07-sensitivity.png)
 
 Full argument: [business case](01-business-case/README.md). Inputs, sensitivity and test sizes: [sizing model](01-business-case/sizing-model.md) ([spreadsheet](01-business-case/revolut-sizing-model.xlsx)).
 

@@ -10,18 +10,18 @@ Before designing any slide I agreed the storyline as a ghost deck: the argument 
 
 | # | Action title | Exhibit |
 | --- | --- | --- |
-| 1 | Revolut loses first-time investors at fund choice, not at fees. Fixing it could pay back at about 36,000 stalled users a year. | Executive summary: question, answer, test results, value |
+| 1 | Revolut loses first-time investors at fund choice, not at fees. Fixing it breaks even at about 36,000 stalled users a year. | Executive summary: question, answer, test results, value |
 | 2 | Revolut is pushing passive investing: its EEA brokerage nearly doubled fee income in 2025. | Fee income and client securities, 2023 to 2025 (audited reports) |
 | 3 | First-time investors stall at fund choice, the point of highest intent. | Confidence curve, the search screen, interview counts |
 | 4 | Five ways to close the leak: only a neutral comparison wins on value, risk and evidence. | Options matrix: value, regulatory risk, cost, evidence |
 | 5 | In a 30-person test, the new view lifted confident choices from 40% to 60% and doubled risk understanding. | One square per tester |
-| 6 | Fees alone barely pay for the fix. The value is turning existing customers into investors. | Low / Base / High value table |
-| 7 | The case turns on one number: how much of the test gain becomes real first orders. | Sensitivity heatmap; break-even by pass-through |
+| 6 | Fees alone barely pay for the fix. The value is turning existing customers into investors. | Low / Base / High value table; break-even by share of the €160 counted (second key assumption) |
+| 7 | The biggest unknown is pass-through: how much of the test gain becomes real first orders. | Sensitivity heatmap; break-even by pass-through |
 | 8 | The main risk is regulatory, not technical: the view must inform, never advise. | Regulatory, conduct, operational and strategic risks; cost to Revolut |
 | 9 | Run a controlled experiment before a full build: more first orders, without more trading. | Metric, guardrails, sample sizes, steps |
 | 10 | My first guess was wrong. Writing the rule down first is what caught it. | Lessons and limits |
 
-Read as a paragraph: Revolut is investing in this exact area (2), and it loses first-time investors at one decision (3). Of five ways to fix that, one wins (4); it works in a test (5) and is worth it mainly as activation (6). One unknown decides the value (7), and the main risk is regulatory (8). So run an experiment that measures both before building (9).
+Read as a paragraph: Revolut is investing in this exact area (2), and it loses first-time investors at one decision (3). Of five ways to fix that, one wins (4); it works in a test (5) and is worth it mainly as activation (6). Pass-through is the biggest unknown and the share of the €160 counted the second (6, 7), and the main risk is regulatory (8). So run an experiment that measures both before building (9).
 
 **Earlier update, November 2026:** after the prototype test the deck grew to 12 slides, results first. That version is kept in `visuals-src/deck-v2/` (not in this repository). The chain below is the original 8-slide plan from October.
 

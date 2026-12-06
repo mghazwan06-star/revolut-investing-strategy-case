@@ -9,7 +9,7 @@
 - **Situation.** Investing is one of Revolut's growth lines. Its EEA brokerage nearly doubled fee income in 2025, to €81.1m, and since December 2024 it has offered free ETF investment plans to every customer. *Sourced.*
 - **Complication.** First-time investors who decide to invest for the long term find index funds easily. They then stall when several near-identical funds appear with nothing explaining the difference: the point of highest intent. 5 of 6 interviewees struggled at that screen, and both who had never invested left the app there. *Primary; all interviewees and testers were university students.*
 - **Resolution.** Of five options, a neutral same-index comparison is the only one that closes the stall, stays on the information side of the advice line, and has test evidence. In a 30-person test, the share who could choose a fund and explain why rose from 40% to 60%, and risk understanding from 30% to 60%. *Primary.*
-- **What it is worth.** In the Base case, the model estimates the fix pays back once about **36,000 stalled users a year** reach it. That is about 0.05% of Revolut's 68.3m retail customers worldwide. Across cautious to optimistic cases, the break-even ranges from about 398,000 to about 3,400. *Model, with assumptions labelled.*
+- **What it is worth.** In the Base case, the fix breaks even once about **36,000 stalled users a year** reach it. This is a threshold, not a forecast. For scale only, it is about 0.05% of Revolut's 68.3m retail customers worldwide; the EEA count is not published. Across cautious to optimistic cases, the break-even ranges from about 398,000 to about 3,400. *Model, with assumptions labelled.*
 
 ## 1. Why this matters to Revolut now
 
@@ -56,7 +56,7 @@ From one yearly cohort, over 3 years. The full model, sensitivity grid and sourc
 Three things drive the answer:
 
 1. **Fees alone are small.** The EEA brokerage earns about 0.8% of average client securities a year (my calculation from its 2025 report). A first-time investor putting €100 a month into a free plan earns Revolut only a few euros a year.
-2. **The value is activation.** These first-time investors are already Revolut customers. Turning one into an investor is worth part of the roughly €160 a peer pays to win a new investing client. I count 25% to 100% of it.
+2. **The value is activation.** These first-time investors are already Revolut customers. Turning one into an investor is worth part of the roughly €160 a peer pays to win a new investing client. That is a proxy for what an investor is worth, not cash saved: Revolut does not pay it for customers it already has. I count 25% to 100% of it, and it is the **second most important assumption**: break-even is about 195,000 stalled users a year at 0% (fees only), 60,000 at 25%, 36,000 at 50% (Base) and 20,000 at 100%.
 3. **The swing factor is pass-through,** meaning how much of the test gain becomes real first orders. At 25% the Base case pays back from about 36,000 stalled users a year. At 5% it needs about 180,000.
 
 ## 5. Recommendation
