@@ -20,9 +20,9 @@
 - **Evidence over opinion:** a decision rule set before any interview, which ruled out my own first guess (fees).
 - **Regulation-aware thinking:** a fix that informs without advising, checked against the EU advice boundary (MiFID II).
 - **Honest numbers:** every input is labelled sourced, primary or assumption, with ranges instead of single guesses.
-- **Communication:** a one-page business case, a 12-slide deck where each title is the conclusion, and a model anyone can change.
+- **Communication:** a one-page business case, a 10-slide deck (plus a 5-slide appendix) where each title is the conclusion, and a model anyone can change.
 
-![Overview. Students stall at choosing a fund, not at fees. A neutral side-by-side view helped them choose. The question: how can Revolut help a first-time student choose with confidence, without giving advice? My answer in three parts: group funds that track the same index; explain each difference and the risk in plain words; never rank. Results from a 30-person test, today versus the new view: chose a fund and could say why 40% to 60%; understood the risk 30% to 60%; read the screen as advice 30% to 10%. Next step: help the 40% still stuck, then a controlled experiment.](06-deck/slides/slide-01-overview.png)
+![Overview. Revolut loses first-time investors at fund choice, not at fees. Fixing it pays back at about 36,000 stalled users a year. The question: what is it worth to Revolut to help a first-time investor choose with confidence, without giving advice? My answer in three parts: close the leak with a neutral side-by-side view of funds on the same index; value it as activation, not fees; prove it with a controlled experiment before a full build. Test results, today versus new view: chose a fund and could say why 40% to 60%; understood the risk 30% to 60%; read the screen as advice 30% to 10%. What it is worth: Base case pays back at about 36,000 stalled users a year, 0.05% of Revolut's 68.3m customers.](06-deck/slides/slide-01-overview.png)
 
 **Jump to:** [Business case](#the-business-case) · [The leak](#where-the-funnel-leaks) · [The fix and test](#the-fix-and-the-test) · [Next step](#recommended-next-step) · [How I worked](#how-i-worked) · [Decisions](#decisions-i-made) · [Lessons](#what-i-learned) · [Limits](#limits-stated-plainly) · [Appendix](#appendix-the-full-evidence-trail)
 
@@ -31,7 +31,7 @@
 | You are | Read | Time |
 | --- | --- | --- |
 | Banking, fintech strategy or finance | [Business case](08-business-case/business-case.md) → [sizing model](08-business-case/README.md) → [prototype test](07-prototype-test/README.md) | 10 min |
-| Consulting | "In 30 seconds" → [business case](08-business-case/business-case.md) → [the 12-slide deck](06-deck/) → [synthesis](03-research/synthesis.md) | 15 min |
+| Consulting | "In 30 seconds" → [business case](08-business-case/business-case.md) → [the 10-slide deck](06-deck/) → [synthesis](03-research/synthesis.md) | 15 min |
 | Product | [Synthesis](03-research/synthesis.md) → [PR/FAQ](04-prfaq/prfaq.md) → [PRD](05-prd/prd.md) → [prototype test](07-prototype-test/README.md) | 20 min |
 
 ---
@@ -50,19 +50,21 @@ What drives it:
 2. **Activation is the value.** An existing customer who starts investing is worth part of the roughly €160 a peer broker (XTB) pays to win a new investing client.
 3. **Pass-through is the swing factor.** The test measured choice, not purchases. How much of the 20-point gain becomes real first orders decides the case, and that is what an experiment must measure.
 
+![The case turns on one number: how much of the test gain becomes real first orders. A heatmap of Base-case net value over 3 years by stalled users a year (25,000 to 500,000) and pass-through (5% to 50%); losses at small pools and low pass-through, €805k at the Base case of 200,000 users and 25%. Stalled users a year needed to break even: about 179,000 at 5% pass-through, 89,000 at 10%, 36,000 at 25%, 18,000 at 50%.](06-deck/slides/slide-08-sensitivity.png)
+
 Full argument: [business case](08-business-case/business-case.md). Inputs, sensitivity grid and test sizes: [sizing model](08-business-case/README.md) ([spreadsheet](08-business-case/revolut-sizing-model.xlsx)).
 
 ## Where the funnel leaks
 
 Revolut puts investing inside the bank app. A student who decides to invest for the long term searches "S&P 500" and finds three funds that track the same index. Cost, size and a risk score are on each fund's own page, never side by side. A first-timer has to open each one and compare in their head.
 
-![Search S&P 500 and three funds appear, with nothing that says how they differ. Five numbered notes on the screenshot: three funds track one index; the only visible difference is the jargon Dist and Acc; different unit prices read as different value; three words per fund; CFD versions with near-identical names further down.](06-deck/slides/slide-07-search.png)
+![Search S&P 500 and three funds appear, with nothing that says how they differ. Five numbered notes on the screenshot: three funds track one index; the only visible difference is the jargon Dist and Acc; different unit prices read as different value; three words per fund; CFD versions with near-identical names further down.](06-deck/slides/slide-04-search.png)
 
 > "The problem wasn't finding products. It was knowing how to choose between them." (a student who had never invested)
 
-![Students lose the most confidence at one step: choosing between near-identical funds. Confidence from 1 to 5: arrive 4, sign up 3, choose a fund 1.5 to 2, place the order 4, afterwards 3. Both students who had never invested left at the choose-a-fund step. Dashed line: my guess before the interviews.](06-deck/slides/slide-05-journey.png)
+![Students lose the most confidence at one step: choosing between near-identical funds. Confidence from 1 to 5: arrive 4, sign up 3, choose a fund 1.5 to 2, place the order 4, afterwards 3. Both students who had never invested left at the choose-a-fund step. Dashed line: my guess before the interviews.](06-deck/slides/slide-03-journey.png)
 
-![Five of six students struggled to pick between similar funds. None were surprised by fees. A grid of six participants against eight friction points. Passed the rule: can't choose between near-identical funds, 5 of 6; didn't understand the product or the risk, 5 of 6. Did not hold up: surprised by fees, 0 of 6; free-trade allowance caused a problem, 0 of 6.](06-deck/slides/slide-06-interviews.png)
+![Five of six students struggled to pick between similar funds. None were surprised by fees. A grid of six participants against eight friction points. Passed the rule: can't choose between near-identical funds, 5 of 6; didn't understand the product or the risk, 5 of 6. Did not hold up: surprised by fees, 0 of 6; free-trade allowance caused a problem, 0 of 6.](06-deck/slides/slide-05-interviews.png)
 
 Only fund choice passed the rule I set in advance. Fees, my own first guess, did not: nobody was surprised by them. Every count is in the [synthesis](03-research/synthesis.md).
 
@@ -103,7 +105,7 @@ A controlled experiment on new EEA users who open a broad index fund page, befor
 
 About 1,100 users per group detect the Base effect (5 points on a 20% baseline); about 6,500 detect the cautious one (2 points). Stop or redesign if the primary metric does not move, or if a guardrail gets worse.
 
-![The prototype passed its first test. The real proof is more first orders without more trading. Primary metric: the share of students who open a broad index fund and place a first order within 7 days, baseline to be measured. Guardrails: trades per month, single-stock or leveraged buys, fee complaints and withdrawals must not rise. Steps: prototype test done; fix what blocks the 40% and a compliance review; controlled experiment; go or stop.](06-deck/slides/slide-11-measure.png)
+![Run a controlled experiment before a full build: more first orders, without more trading. Primary metric: of new EEA users who open a broad index fund, the share who place a first order within 7 days; about 1,100 users per group detect the Base effect, about 6,500 the cautious one. Guardrails that must not rise: trades per month, first buys in single stocks, leveraged products or CFDs, advice-reading complaints and support contacts. Steps: prototype test done; compliance review and fix what blocks the 40%; controlled experiment that measures pass-through; go or stop.](06-deck/slides/slide-09-next.png)
 
 ---
 
@@ -148,9 +150,9 @@ Every claim is labelled Primary (my walkthrough, interviews and test) or Seconda
 | Fees put first-timers off | Not supported: nobody was surprised; costs show before Submit |
 | The right funds are hard to find | Not supported: everyone found them with search |
 | Choosing is hard | **Supported, and narrower:** choosing between near-identical funds |
-| The fix pays through trading fees | **Not really:** a passive investor earns a few euros a year; the value is activation |
+| Trading fees are the natural way to value the fix | **Not really:** a passive investor earns a few euros a year; the value is activation |
 
-![My first guess was wrong. Writing the rule down first is what caught it. Four lessons: set the bar before the evidence; finding is not choosing; use what the product already has; test cheaply and report the cost too. Limits: small samples; both versions in one session; I ran and scored the tests; students only and no Revolut data; advice boundary from secondary sources.](06-deck/slides/slide-12-lessons.png)
+![My first guess was wrong. Writing the rule down first is what caught it. Four lessons: set the bar before the evidence; finding is not choosing; the obvious revenue line was the weak one; test cheaply and report the cost too. Limits: small samples; both versions in one session; I ran and scored the tests; no Revolut data, so pool size, pass-through and build cost are assumptions; advice boundary from secondary sources.](06-deck/slides/slide-10-lessons.png)
 
 ## Limits, stated plainly
 
@@ -173,7 +175,7 @@ The product work behind the case, in the order I did it. Each folder opens with 
 | 3. Research | [Interview guide](03-research/interview-guide.md) · [Synthesis](03-research/synthesis.md) | Six interviews, every friction moment counted against a rule set in advance | 10 min |
 | 4. PR/FAQ | [PR/FAQ](04-prfaq/prfaq.md) | The fix written as if it had launched | 5 min |
 | 5. PRD | [PRD](05-prd/prd.md) | Problem, metrics and guardrails, requirements, regulatory risks | 15 min |
-| 6. Deck | [12 slides](06-deck/) · [PDF](06-deck/revolut-teardown-deck.pdf) | The product case, results first | 5 min |
+| 6. Deck | [10 slides + appendix](06-deck/) · [PDF](06-deck/revolut-teardown-deck.pdf) | The whole case: why it matters, the leak, the test, the value, the next step | 5 min |
 | 7. Prototype test | [Results](07-prototype-test/README.md) | Today's screens versus the new view, 30 first-time investors | 3 min |
 | 8. Business case | [One page](08-business-case/business-case.md) · [Sizing model](08-business-case/README.md) · [Spreadsheet](08-business-case/revolut-sizing-model.xlsx) | What the fix is worth, and how a test would settle it | 10 min |
 | Research board | [Miro board](https://miro.com/app/board/uXjVEYcX4L0=/) | Interview snapshots, synthesis, opportunity tree, assumption map (view-only, no account needed) | browse |

@@ -4,7 +4,26 @@
 
 Before designing any slide I agreed the storyline as a ghost deck: the argument as a chain of action titles, using consulting storyline methods (SCQA opening, Pyramid Principle, action titles). Every number traces to the [synthesis](../03-research/synthesis.md), the [PRD](../05-prd/prd.md) or the [teardown log](../02-teardown/teardown-log.md).
 
-**Update, November 2026:** after the prototype test the deck grew to 12 slides. Results now come first, as they should for a reader with five minutes: an overview, the test results and the evidence trail (slides 1 to 3), then the original storyline (slides 4 to 9), the prototype test (10), what comes next (11) and what I learned (12). The chain below is the original 8-slide plan.
+**Update, December 2026:** I reframed the deck as a fintech strategy case, with the business case added. It is now 10 slides plus a 5-slide appendix. The main slides answer "what is it worth to Revolut?". The method, my guesses, the proposal and the test detail moved to the appendix (A1 to A5). Nothing was cut.
+
+## Current title chain (December 2026)
+
+| # | Action title | Exhibit |
+| --- | --- | --- |
+| 1 | Revolut loses first-time investors at fund choice, not at fees. Fixing it pays back at about 36,000 stalled users a year. | Executive summary: question, answer, test results, value |
+| 2 | Revolut is pushing passive investing: its EEA brokerage nearly doubled fee income in 2025. | Fee income and client securities, 2023 to 2025 (audited reports) |
+| 3 | Students lose the most confidence at one step: choosing between near-identical funds. | Journey map |
+| 4 | Search "S&P 500" and three funds appear, with nothing that says how they differ. | Annotated screenshot |
+| 5 | Five of six students struggled to pick between similar funds. None were surprised by fees. | Evidence grid |
+| 6 | In a 30-person test, the new view lifted confident choices from 40% to 60% and doubled risk understanding. | One square per tester |
+| 7 | Fees alone barely pay for the fix. The value is turning existing customers into investors. | Low / Base / High value table; value per investor split |
+| 8 | The case turns on one number: how much of the test gain becomes real first orders. | Sensitivity heatmap; break-even by pass-through |
+| 9 | Run a controlled experiment before a full build: more first orders, without more trading. | Metric, guardrails, sample sizes, steps |
+| 10 | My first guess was wrong. Writing the rule down first is what caught it. | Lessons and limits |
+
+Read as a paragraph: there is a leak worth fixing (1), Revolut is investing in this exact area (2), here is where and why it leaks (3 to 5), the fix works in a test (6), it is worth it mainly as activation (7), one unknown decides it (8), so run an experiment that measures it (9).
+
+**Earlier update, November 2026:** after the prototype test the deck grew to 12 slides, results first. That version is kept in `visuals-src/deck-v2/` (not in this repository). The chain below is the original 8-slide plan from October.
 
 ## SCQA
 
