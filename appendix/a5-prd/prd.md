@@ -98,7 +98,7 @@ Why this primary metric: it measures the outcome in the job statement (a confide
 One button, one screen and two lines of copy, all built from data the app already holds.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Search S&P 500"] --> B{"2 or more funds<br/>on the same index?"}
     B -- No --> C["Normal results"]
     B -- Yes --> D["Button: Same index,<br/>what's different?"]

@@ -29,19 +29,20 @@ H4 was added after the walkthrough. The verdict on each is in the [synthesis](..
 
 | Deliverable | Where |
 | --- | --- |
-| Screen-by-screen teardown and journey map | [02-teardown](../a2-app-review/) |
+| Screen-by-screen teardown and journey map | [A2 App review](../a2-app-review/) |
 | Three competitors compared on fees and choice | [Alternatives comparison](../a2-app-review/alternatives-comparison.md) |
-| Six interviews and a synthesis against a rule set in advance | [03-research](../a3-user-research/) |
-| One-page PR/FAQ | [04-prfaq](../a4-prfaq/prfaq.md) |
-| PRD: one problem, one primary metric, guardrails, non-goals | [05-prd](../a5-prd/prd.md) |
-| Eight-slide deck and a research board | [06-deck](../../02-deck/) · [Miro](https://miro.com/app/board/uXjVEYcX4L0=/) |
+| Six interviews and a synthesis against a rule set in advance | [A3 User research](../a3-user-research/) |
+| One-page PR/FAQ | [A4 PR/FAQ](../a4-prfaq/prfaq.md) |
+| PRD: one problem, one primary metric, guardrails, non-goals | [A5 PRD](../a5-prd/prd.md) |
+| Deck (10 slides plus an 8-slide appendix) and a research board | [Deck](../../02-deck/) · [Miro](https://miro.com/app/board/uXjVEYcX4L0=/) |
+| Added Nov to Dec 2026: a 30-person prototype test, and a business case with a sizing model | [Test results](../../03-test-results/README.md) · [Business case](../../01-business-case/README.md) |
 
 ## Non-goals, on purpose
 
 - A teardown of all of Revolut investing or the whole app
-- Detailed screen designs: the proposal stays at principles until a prototype test
+- Detailed screen designs: the proposal stays at principles until a prototype test *(the prototype test followed in November: [results](../../03-test-results/README.md))*
 - More than three competitors
-- A financial model or invented numbers: metric targets are proposals with "baseline to be measured"
+- Invented numbers: metric targets are proposals with "baseline to be measured". *(A financial model was a non-goal in October. It was added in December as the [sizing model](../../01-business-case/sizing-model.md), built only from public filings and labelled assumptions.)*
 - Pitching a solution during interviews
 - Names of any interviewee, anywhere
 - Claiming statistical proof from six interviews: it is early evidence

@@ -1,6 +1,6 @@
-# Test results: does the comparison help first-time investors choose?
-
 [← Deck storyline](../02-deck/storyline.md) · **Step 3 of 3: Test results** · Next: [Appendix: scope →](../appendix/a1-scope/brief.md) · [Overview](../README.md)
+
+# Test results: does the comparison help first-time investors choose?
 
 After choosing the comparison over four other options, I tested it with 30 new people in two rounds: 10, then 20 a week later. This page records what I did and what I found. **Evidence label: Primary** (my own sessions, run in November 2026).
 
