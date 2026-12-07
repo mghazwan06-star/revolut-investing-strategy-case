@@ -16,7 +16,7 @@
 | **Understood the risk** | 30% → **60%** | [30-person test](03-test-results/README.md) |
 | **Read the screen as advice** (lower is better) | 30% → **10%** | [30-person test](03-test-results/README.md) |
 | **Break-even, Base case** | ~**36,000** stalled users a year: a threshold, not a forecast (range ~3,400 to ~398,000) | [Sizing model](01-business-case/sizing-model.md) |
-| **Recommendation** | A controlled experiment before a full build, with guardrails against over-trading | [Business case](01-business-case/README.md#5-recommendation) |
+| **Recommendation** | A controlled experiment before a full build, with guardrails against over-trading | [Business case](01-business-case/README.md#6-recommendation) |
 
 **The story in four lines**
 - **The business:** Revolut's EEA brokerage nearly doubled fee income in 2025, to €81.1m, and has offered free ETF plans to every customer since December 2024. Passive investing is a growth line.
@@ -29,6 +29,7 @@
 | You are | Read | Time |
 | --- | --- | --- |
 | Banking, fintech or finance | [Business case](01-business-case/README.md) → [sizing model](01-business-case/sizing-model.md) → [test results](03-test-results/README.md) | 10 min |
+| Equity research or investing | [Business case](01-business-case/README.md) → [how an investor would read it](01-business-case/README.md#5-how-an-investor-would-read-this) → [sizing model](01-business-case/sizing-model.md) | 10 min |
 | Strategy or consulting | [Business case](01-business-case/README.md) → [the 10-slide deck](02-deck/) → [synthesis](appendix/a3-user-research/synthesis.md) | 15 min |
 | Product | [Synthesis](appendix/a3-user-research/synthesis.md) → [PR/FAQ](appendix/a4-prfaq/prfaq.md) → [PRD](appendix/a5-prd/prd.md) → [test results](03-test-results/README.md) | 20 min |
 
@@ -71,7 +72,7 @@ What drives it:
 
 ![The biggest unknown is pass-through: how much of the test gain becomes real first orders. A heatmap of Base-case net value over 3 years by stalled users a year (25,000 to 500,000) and pass-through (5% to 50%); losses at small pools and low pass-through, €805k at the Base case of 200,000 users and 25%. Stalled users a year needed to break even: about 179,000 at 5% pass-through, 89,000 at 10%, 36,000 at 25%, 18,000 at 50%.](02-deck/slides/slide-07-sensitivity.png)
 
-Full argument: [business case](01-business-case/README.md). Inputs, sensitivity and test sizes: [sizing model](01-business-case/sizing-model.md) ([spreadsheet](01-business-case/revolut-sizing-model.xlsx)).
+Full argument: [business case](01-business-case/README.md). Does free ETF investing dilute what Revolut earns per euro? [How an investor would read this](01-business-case/README.md#5-how-an-investor-would-read-this). Inputs, sensitivity and test sizes: [sizing model](01-business-case/sizing-model.md) ([spreadsheet](01-business-case/revolut-sizing-model.xlsx)).
 
 ## Risk and regulation
 

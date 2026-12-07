@@ -59,7 +59,25 @@ Three things drive the answer:
 2. **The value is activation.** These first-time investors are already Revolut customers. Turning one into an investor is worth part of the roughly €160 a peer pays to win a new investing client. That is a proxy for what an investor is worth, not cash saved: Revolut does not pay it for customers it already has. I count 25% to 100% of it, and it is the **second most important assumption**: break-even is about 195,000 stalled users a year at 0% (fees only), 60,000 at 25%, 36,000 at 50% (Base) and 20,000 at 100%.
 3. **The swing factor is pass-through,** meaning how much of the test gain becomes real first orders. At 25% the Base case pays back from about 36,000 stalled users a year. At 5% it needs about 180,000.
 
-## 5. Recommendation
+## 5. How an investor would read this
+
+**The question an equity analyst would ask:** do free ETF plans water down what Revolut earns per euro invested, or does turning more customers into investors pay for it? Revolut is not listed, so this is how a public-markets reader would frame the case, not a view on its valuation. *Sourced figures; ratios are my calculations.*
+
+| EEA brokerage (Revolut Securities Europe UAB) | 2024 | 2025 |
+| --- | --- | --- |
+| Average client securities (mean of start and end of year) | €6.03bn | €11.35bn |
+| Fee and commission income ÷ average client securities | 0.69% | 0.71% |
+| Net operating income ÷ average client securities | 0.82% | 0.82% |
+
+The average of two year-end balances is a rough measure: balances grew fast within each year, partly from market moves.
+
+1. **No visible dilution yet.** 2025 was the first full year of free ETF plans, and income per euro of client securities held steady. Fee income grew 1.94x while average client securities grew 1.88x, so the two moved almost together. (Comparing fee growth with year-end balances, +94% against +49%, makes the gap look bigger than it is.) **Caveat:** CFDs also launched across most of the EEA in 2025, and the reports do not split income by product, so higher-margin trading could be masking lower ETF yields. One year is not a trend. **What to watch in the 2026 report:** whether fee income per euro falls as ETF plans grow, and whether portfolio management income (Robo-Advisor: €0.5m in 2024, €2.2m in 2025) keeps rising.
+2. **A new passive investor is worth activation, not commissions.** At about 0.8% a year, a first-time investor with a small balance earns Revolut a few euros a year: about €18 of the €98 Base value per extra investor over three years. The rest is a share of the ~€160 a listed peer (XTB) pays to win a client, a proxy for an investor's worth, not cash saved. So the fix should be judged on activation and retention, which only Revolut's own data can measure, not on brokerage revenue.
+3. **The highest-revenue routes carry the most conduct risk.** A default fund or a steer to the Robo-Advisor (0.75% a year) would earn more per euro, but the first is likely a personal recommendation under MiFID II and the second pushes a costlier product at the moment of choice (sections 3 and 7). The neutral comparison gives up that upside for a route compliance can sign off. Read it as capped upside with lower regulatory risk, not as the revenue-maximising option.
+
+**What would change this view:** a fall in fee income per euro in the 2026 report while ETF plans keep growing would mean dilution is real, and activation would have to carry more of the case. A split of income by product in future reports would let the CFD caveat be tested directly.
+
+## 6. Recommendation
 
 **Run a controlled experiment before a full build.** Show the new view to half of new EEA users who open a broad index fund page, and measure:
 
@@ -72,7 +90,7 @@ Three things drive the answer:
 
 The test randomises everyone who opens a fund page, and only those who would have stalled can be won back, so the effect is smaller across the whole group: 4 points in the Base case (5 points × the 80% who would stall, on a 20% baseline). Detecting it needs about 1,700 users per group; the cautious effect (1.6 points) needs about 10,100. **Stop or redesign** if the primary metric does not move at the cautious effect size, or if any guardrail gets worse.
 
-## 6. Risk and regulation
+## 7. Risk and regulation
 
 - **Information versus advice.** Under MiFID II, a personal recommendation counts as advice. The view must show neutral facts only, with no ranking, "best" or badges. In the test, 10% still read it as advice, so compliance review comes before launch. *Secondary; legal texts not read by me.*
 - **Over-trading.** More confidence could mean more risk-taking. The guardrails above watch for it.
@@ -80,6 +98,6 @@ The test randomises everyone who opens a fund page, and only those who would hav
 - **Cost to Revolut.** €50k to €200k one-off for build and compliance review, plus €10k to €50k a year to run (assumptions, not quotes). Both are included in the break-even.
 - **Root cause.** Some interviewees had no investing goal at all. The view helps people choose, but it cannot give them a reason to invest.
 
-## 7. What this case does not claim
+## 8. What this case does not claim
 
 I have no Revolut internal data. The size of the stalled pool is an illustrative range. The lift comes from a 30-person test of understanding and choice, not of real purchases, and everyone saw both versions. "Acquisition cost avoided" is a benchmark value, not cash saved. Retention and extra deposits are left out of the totals, as upside to be measured.

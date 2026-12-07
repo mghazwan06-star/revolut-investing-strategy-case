@@ -33,11 +33,11 @@ Details: [sizing model](../01-business-case/sizing-model.md) · [spreadsheet](..
 
 ### 8. Risk and regulation
 ![The main risk is regulatory, not technical: the view must inform, never advise. Regulatory: under MiFID II a personal recommendation counts as advice; mitigation, no ranking, badges or best, and compliance sign-off because 10% still read it as advice. Conduct: over-trading and risk-taking; mitigation, guardrails on trades per month and risky first buys. Operational: data accuracy; mitigation, use the same data as each fund page. Strategic: some interviewees had no investing goal; mitigation, size only the choice problem. Cost to Revolut, assumptions: €50k to 200k one-off build and compliance review, €10k to 50k a year running, included in the break-even.](slides/slide-08-risk.png)
-Details: [business case](../01-business-case/README.md#6-risk-and-regulation)
+Details: [business case](../01-business-case/README.md#7-risk-and-regulation)
 
 ### 9. Recommendation
 ![Run a controlled experiment before a full build: more first orders, without more trading. Primary metric: of new EEA users who open a broad index fund, the share who place a first order within 7 days; about 1,700 users per group detect the Base effect, about 10,100 the cautious one. Guardrails that must not rise: trades per month, first buys in single stocks, leveraged products or CFDs, advice-reading complaints and support contacts. Steps: prototype test done; compliance review and fix what blocks the 40%; controlled experiment that measures pass-through; go or stop. Test before building because the value depends on pass-through and the advice boundary needs sign-off.](slides/slide-09-next.png)
-Details: [business case](../01-business-case/README.md#5-recommendation)
+Details: [business case](../01-business-case/README.md#6-recommendation)
 
 ### 10. What I learned
 ![My first guess was wrong. Writing the rule down first is what caught it. Four lessons: set the bar before the evidence; finding is not choosing; the obvious revenue line was the weak one; test cheaply and report the cost too. Limits: small samples; both versions in one session; I ran and scored the tests; no Revolut data, so pool size, pass-through and build cost are assumptions; advice boundary from secondary sources.](slides/slide-10-lessons.png)
